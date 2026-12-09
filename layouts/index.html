@@ -1,0 +1,38 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="trio">
+    {{ range .Params.trio }}
+    <figure>
+      <img src="{{ .img }}" alt="{{ .caption }}" loading="lazy">
+      <figcaption>{{ .caption }}</figcaption>
+    </figure>
+    {{ end }}
+  </div>
+  <div class="intro">
+    {{ .Content }}
+  </div>
+</section>
+
+<section class="cards">
+  <a class="card card-olive" href="{{ "textos/" | relURL }}">
+    <h2>Textos</h2>
+    <p><strong>64 posts do LinkedIn</strong>, de 2016 a 2026 — risco financeiro, IA, filosofia, livros. Texto exato, sem reescrita.</p>
+  </a>
+  <a class="card card-wine" href="{{ "tweets/" | relURL }}">
+    <h2>Tweets</h2>
+    <p><strong>52.733 posts do X/Twitter</strong>, de 2009 a 2026, com busca por ano, tipo e texto. E os <strong>150 curados</strong>.</p>
+  </a>
+  <a class="card card-navy" href="{{ "instagram/" | relURL }}">
+    <h2>Instagram</h2>
+    <p>Destaques <strong>Ideias (35)</strong>, <strong>Elô (28)</strong> e <strong>Pálido (5)</strong> transcritos, mais <strong>12 posts do feed</strong> com fotos.</p>
+  </a>
+  <a class="card card-red" href="{{ "giro/" | relURL }}">
+    <h2>Giro do Elói</h2>
+    <p>Briefing diário às 7h30: as dez notícias do dia, o Internacional, Fora da Bolha, Cultura — e o podcast.</p>
+  </a>
+</section>
+
+<section class="note">
+  <p>Este blog é o arquivo pessoal do Elói: o que ele escreveu e produziu ao longo dos anos, reunido num lugar que é dele. O conteúdo foi coletado em dezembro de 2026 a partir das contas dele no LinkedIn, no X/Twitter e no Instagram. Onde a fonte estava incompleta — texto cortado pelo feed, slides de carrossel não baixados, vídeos só com a capa — a lacuna está marcada, sem inventar nada.</p>
+</section>
+{{ end }}

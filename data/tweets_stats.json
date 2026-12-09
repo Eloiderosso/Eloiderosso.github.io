@@ -1,0 +1,265 @@
+{
+ "total": 52733,
+ "posts_com_quebra_de_linha": 4793,
+ "duplicatas_exatas": 2,
+ "problemas_registrados": 0,
+ "por_ano": {
+  "2009": 2,
+  "2010": 26,
+  "2011": 9215,
+  "2012": 16131,
+  "2013": 2652,
+  "2014": 486,
+  "2015": 148,
+  "2016": 868,
+  "2017": 2505,
+  "2018": 2981,
+  "2019": 3788,
+  "2020": 2020,
+  "2021": 3690,
+  "2022": 2015,
+  "2023": 1983,
+  "2024": 1918,
+  "2025": 1050,
+  "2026": 1255
+ },
+ "por_tipo": {
+  "retweet": 10875,
+  "original": 33249,
+  "resposta": 8609
+ },
+ "por_ano_e_tipo": {
+  "2009": {
+   "original": 1,
+   "resposta": 1
+  },
+  "2010": {
+   "resposta": 10,
+   "original": 11,
+   "retweet": 5
+  },
+  "2011": {
+   "retweet": 1069,
+   "original": 5851,
+   "resposta": 2295
+  },
+  "2012": {
+   "original": 11359,
+   "retweet": 1956,
+   "resposta": 2816
+  },
+  "2013": {
+   "original": 1836,
+   "retweet": 419,
+   "resposta": 397
+  },
+  "2014": {
+   "original": 362,
+   "retweet": 92,
+   "resposta": 32
+  },
+  "2015": {
+   "retweet": 10,
+   "original": 99,
+   "resposta": 39
+  },
+  "2016": {
+   "resposta": 47,
+   "original": 446,
+   "retweet": 375
+  },
+  "2017": {
+   "retweet": 1001,
+   "original": 1346,
+   "resposta": 158
+  },
+  "2018": {
+   "original": 1527,
+   "retweet": 1181,
+   "resposta": 273
+  },
+  "2019": {
+   "original": 2090,
+   "retweet": 936,
+   "resposta": 762
+  },
+  "2020": {
+   "retweet": 396,
+   "original": 1351,
+   "resposta": 273
+  },
+  "2021": {
+   "original": 2095,
+   "retweet": 951,
+   "resposta": 644
+  },
+  "2022": {
+   "original": 1141,
+   "retweet": 623,
+   "resposta": 251
+  },
+  "2023": {
+   "original": 1231,
+   "retweet": 436,
+   "resposta": 316
+  },
+  "2024": {
+   "retweet": 633,
+   "resposta": 179,
+   "original": 1106
+  },
+  "2025": {
+   "original": 625,
+   "resposta": 56,
+   "retweet": 369
+  },
+  "2026": {
+   "retweet": 423,
+   "original": 772,
+   "resposta": 60
+  }
+ },
+ "arquivos": {
+  "2009": [
+   {
+    "arquivo": "tweets-2009.json",
+    "posts": 2,
+    "bytes": 291
+   }
+  ],
+  "2010": [
+   {
+    "arquivo": "tweets-2010.json",
+    "posts": 26,
+    "bytes": 5097
+   }
+  ],
+  "2011": [
+   {
+    "arquivo": "tweets-2011-parte1.json",
+    "posts": 4608,
+    "bytes": 784049
+   },
+   {
+    "arquivo": "tweets-2011-parte2.json",
+    "posts": 4607,
+    "bytes": 751881
+   }
+  ],
+  "2012": [
+   {
+    "arquivo": "tweets-2012-parte1.json",
+    "posts": 5377,
+    "bytes": 854021
+   },
+   {
+    "arquivo": "tweets-2012-parte2.json",
+    "posts": 5377,
+    "bytes": 919778
+   },
+   {
+    "arquivo": "tweets-2012-parte3.json",
+    "posts": 5377,
+    "bytes": 913471
+   }
+  ],
+  "2013": [
+   {
+    "arquivo": "tweets-2013.json",
+    "posts": 2652,
+    "bytes": 430295
+   }
+  ],
+  "2014": [
+   {
+    "arquivo": "tweets-2014.json",
+    "posts": 486,
+    "bytes": 75073
+   }
+  ],
+  "2015": [
+   {
+    "arquivo": "tweets-2015.json",
+    "posts": 148,
+    "bytes": 23882
+   }
+  ],
+  "2016": [
+   {
+    "arquivo": "tweets-2016.json",
+    "posts": 868,
+    "bytes": 147221
+   }
+  ],
+  "2017": [
+   {
+    "arquivo": "tweets-2017.json",
+    "posts": 2505,
+    "bytes": 447115
+   }
+  ],
+  "2018": [
+   {
+    "arquivo": "tweets-2018.json",
+    "posts": 2981,
+    "bytes": 568012
+   }
+  ],
+  "2019": [
+   {
+    "arquivo": "tweets-2019.json",
+    "posts": 3788,
+    "bytes": 674637
+   }
+  ],
+  "2020": [
+   {
+    "arquivo": "tweets-2020.json",
+    "posts": 2020,
+    "bytes": 360652
+   }
+  ],
+  "2021": [
+   {
+    "arquivo": "tweets-2021.json",
+    "posts": 3690,
+    "bytes": 674899
+   }
+  ],
+  "2022": [
+   {
+    "arquivo": "tweets-2022.json",
+    "posts": 2015,
+    "bytes": 371798
+   }
+  ],
+  "2023": [
+   {
+    "arquivo": "tweets-2023.json",
+    "posts": 1983,
+    "bytes": 406456
+   }
+  ],
+  "2024": [
+   {
+    "arquivo": "tweets-2024.json",
+    "posts": 1918,
+    "bytes": 365676
+   }
+  ],
+  "2025": [
+   {
+    "arquivo": "tweets-2025.json",
+    "posts": 1050,
+    "bytes": 202167
+   }
+  ],
+  "2026": [
+   {
+    "arquivo": "tweets-2026.json",
+    "posts": 1255,
+    "bytes": 244431
+   }
+  ]
+ }
+}

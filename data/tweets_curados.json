@@ -1,0 +1,1003 @@
+{
+ "meta": {
+  "fonte": "Arquivo oficial do X/Twitter (@eloiderosso), 6 arquivos TXT em ~/workspace/twitter-tweets/, 52.733 posts de 29/12/2009 a 02/11/2026",
+  "criterio": "Somente tweets próprios (tipo (tweet)); sem retweets e sem respostas. Excluídos tweets só com link ou com menos de 15 caracteres de texto. Texto exato, sem reescrever. Sem métricas de engajamento: o arquivo não tem likes nem views.",
+  "total_curados": 150,
+  "total_posts_arquivo": 52731,
+  "total_proprios_arquivo": 33248
+ },
+ "counts_by_year": {
+  "2009": {
+   "total": 2,
+   "proprios": 1,
+   "curados": 1
+  },
+  "2010": {
+   "total": 26,
+   "proprios": 11,
+   "curados": 1
+  },
+  "2011": {
+   "total": 9213,
+   "proprios": 5850,
+   "curados": 17
+  },
+  "2012": {
+   "total": 16131,
+   "proprios": 11359,
+   "curados": 24
+  },
+  "2013": {
+   "total": 2652,
+   "proprios": 1836,
+   "curados": 10
+  },
+  "2014": {
+   "total": 486,
+   "proprios": 362,
+   "curados": 4
+  },
+  "2015": {
+   "total": 148,
+   "proprios": 99,
+   "curados": 2
+  },
+  "2016": {
+   "total": 868,
+   "proprios": 446,
+   "curados": 5
+  },
+  "2017": {
+   "total": 2505,
+   "proprios": 1346,
+   "curados": 9
+  },
+  "2018": {
+   "total": 2981,
+   "proprios": 1527,
+   "curados": 9
+  },
+  "2019": {
+   "total": 3788,
+   "proprios": 2090,
+   "curados": 11
+  },
+  "2020": {
+   "total": 2020,
+   "proprios": 1351,
+   "curados": 9
+  },
+  "2021": {
+   "total": 3690,
+   "proprios": 2095,
+   "curados": 11
+  },
+  "2022": {
+   "total": 2015,
+   "proprios": 1141,
+   "curados": 8
+  },
+  "2023": {
+   "total": 1983,
+   "proprios": 1231,
+   "curados": 8
+  },
+  "2024": {
+   "total": 1918,
+   "proprios": 1106,
+   "curados": 8
+  },
+  "2025": {
+   "total": 1050,
+   "proprios": 625,
+   "curados": 6
+  },
+  "2026": {
+   "total": 1255,
+   "proprios": 772,
+   "curados": 7
+  }
+ },
+ "tweets": [
+  {
+   "n": 1,
+   "date": "2009-12-29 17:58",
+   "year": 2009,
+   "text": "acabei de entrar no twitter!!!"
+  },
+  {
+   "n": 2,
+   "date": "2010-12-14 17:19",
+   "year": 2010,
+   "text": "nao se esqueçam, que o gremio assim como unico time gaucho invicto no mundial, tbm é o unico time gaucho campeão da segundona"
+  },
+  {
+   "n": 3,
+   "date": "2011-03-17 16:48",
+   "year": 2011,
+   "text": "UEFAEL  MCity 1 X 0 DKiev  brasileiro Danilo Silva(ex-Internacional) atuando, City ganha fácil, mas pode apresentar futebol melhor!"
+  },
+  {
+   "n": 4,
+   "date": "2011-04-08 13:51",
+   "year": 2011,
+   "text": "tenho poucos vicios, q sao: café, rufles, ver futebol e programas esportivos, ver filmes e seriados"
+  },
+  {
+   "n": 5,
+   "date": "2011-04-08 18:15",
+   "year": 2011,
+   "text": "se alguem ai gosta de cinema, tem esse blog: http://www.classedecinema.blogspot.com/   do meu amigo @yuriclc , varias dicas boas de filmes!!"
+  },
+  {
+   "n": 6,
+   "date": "2011-04-18 15:06",
+   "year": 2011,
+   "text": "...Por isso nessa data, te agradeço por tudo!Agradeço a Deus por botar você na minha vida.Parabéns pelo teu dia, PAI!! FELIZ ANIVERSÁRIO!"
+  },
+  {
+   "n": 7,
+   "date": "2011-04-27 15:02",
+   "year": 2011,
+   "text": "Acabo de completar \"Qual seria o filme de sua vida\" e meu resultado foi: Harry Potter! Experimente: http://bit.ly/kUGOsN"
+  },
+  {
+   "n": 8,
+   "date": "2011-05-15 19:08",
+   "year": 2011,
+   "text": "é um sentimento, para mim uma religiao, salve bodinho, dom elias e tbm FALCAOOOO, VAMO INTER VAMO INTER!!!! #QuemRiPorUltimoRiDoGremio"
+  },
+  {
+   "n": 9,
+   "date": "2011-05-19 20:00",
+   "year": 2011,
+   "text": "torço pelos jogadores q se deram bem no inter e foram jogar em outros times! porem... se foram jogar no gremio  ou no corinthians TENHO ÓDIO"
+  },
+  {
+   "n": 10,
+   "date": "2011-05-20 18:43",
+   "year": 2011,
+   "text": "engraçado como o mundo mudou, eu lendo um livro pela internet, traduzido pelo google tradutor!! AMO TECNOLOGIA POR ISSO!!!"
+  },
+  {
+   "n": 11,
+   "date": "2011-05-29 02:32",
+   "year": 2011,
+   "text": "curti afu os som da The Runaways , baxei varias musicas já!! recomendo pra quem gosta de um rock das antigas"
+  },
+  {
+   "n": 12,
+   "date": "2011-06-03 18:36",
+   "year": 2011,
+   "text": "@vernanjonas meu trabalho sobre futebol americano fico muuuuito legal, fiz umas coisas legais!! VAI BOMBA!! tem \"efeito especiais"
+  },
+  {
+   "n": 13,
+   "date": "2011-06-11 11:51",
+   "year": 2011,
+   "text": "Grêmio contrata Alex Silva..pq será q o SP iria dispensar um bom jogador assim?? ESTRANHO..."
+  },
+  {
+   "n": 14,
+   "date": "2011-06-16 19:40",
+   "year": 2011,
+   "text": "http://www.youtube.com/watch?v=V3tcmmQ0d10&feature=fvst amo esse filme... muito boa a  ideia do @fellipegoulartt  pro trabalho do senai..."
+  },
+  {
+   "n": 15,
+   "date": "2011-06-16 19:55",
+   "year": 2011,
+   "text": "Grêmio 10 anos sem um título de relevância... e é o Inter que está em crise... a imprensa.. vc me faz rir..."
+  },
+  {
+   "n": 16,
+   "date": "2011-07-20 14:17",
+   "year": 2011,
+   "text": "esses dias chuvosos me fazem ouvir @doyoulike  e @fresnorock , tomando café... por isso que amo porto alegre : )"
+  },
+  {
+   "n": 17,
+   "date": "2011-09-07 19:30",
+   "year": 2011,
+   "text": "Tempo sem café: 1 dia , 22 horas e 10 minutos...."
+  },
+  {
+   "n": 18,
+   "date": "2011-09-08 15:10",
+   "year": 2011,
+   "text": "Tempo sem café : 2 dias 17 horas e 50 minutos... estou sedento por um café... : /"
+  },
+  {
+   "n": 19,
+   "date": "2011-12-30 16:28",
+   "year": 2011,
+   "text": "O Grêmio tá trazendo tudo que é refugo do Inter: Rockemback, Sorondo, Daniel Carvalho(especulação) e Giuliano. O Mathias tá dando sopa..."
+  },
+  {
+   "n": 20,
+   "date": "2012-01-06 14:32",
+   "year": 2012,
+   "text": "Bá sério, férias não prestam. Preciso da rotina de volta: trabalho, academia escola. Dae não tenho que ficar ouvindo isso."
+  },
+  {
+   "n": 21,
+   "date": "2012-01-09 17:02",
+   "year": 2012,
+   "text": "me dando um terço do dinheiro dele dava pra pensar “@MihViana: @FellipeGoulartt Quem me dera! Haha”"
+  },
+  {
+   "n": 22,
+   "date": "2012-01-17 13:48",
+   "year": 2012,
+   "text": "Uma coisa que eu comecei a ouvir faz pouco tempo, através de um amigo ( @ChristianWelter )é rock argentino. É muito bom :D"
+  },
+  {
+   "n": 23,
+   "date": "2012-01-17 13:58",
+   "year": 2012,
+   "text": "E vamos Inter não podemos perder TUM TUM TUM e vamos Inter que temos que ganhar TUM TUM TUM daria a vida por um campeonato uma taça a mais"
+  },
+  {
+   "n": 24,
+   "date": "2012-01-17 22:52",
+   "year": 2012,
+   "text": "Legal que o cinema do Total tem \"poltronas especiais para namorados que não queiram ver o filme\" hahahah"
+  },
+  {
+   "n": 25,
+   "date": "2012-01-24 21:29",
+   "year": 2012,
+   "text": "Lá vem o gringo \\o/ \" @Diario_SPORT: Dátolo, al Internacional de Porto Alegre http://bit.ly/AjCNhv"
+  },
+  {
+   "n": 26,
+   "date": "2012-01-26 19:30",
+   "year": 2012,
+   "text": "A maioria dos instrutores da Escola Rubra no meu tempo de escolinha eram estudantes e faziam estágio na base do Inter. Hoje não sei como é."
+  },
+  {
+   "n": 27,
+   "date": "2012-02-08 19:39",
+   "year": 2012,
+   "text": "FODEO D: “@ComuDoInter: Em nota, Fox Sports anuncia que jogo do Inter não será transmitido no FX e Speed - Internacional - ZH Esportes"
+  },
+  {
+   "n": 28,
+   "date": "2012-02-10 00:24",
+   "year": 2012,
+   "text": "@LeoRenner se bem que a ambição por dinheiro quase que cancelou a última temporada da NFL"
+  },
+  {
+   "n": 29,
+   "date": "2012-02-13 22:57",
+   "year": 2012,
+   "text": "Ainda bem que não perdi meu tempo vendo essa série Alcatraz, meu deus. Todo episódio a mesma coisa, fugitivo e no final capturam o cara"
+  },
+  {
+   "n": 30,
+   "date": "2012-02-14 16:53",
+   "year": 2012,
+   "text": "O dia que a PUC tiver um livro que eu quero disponível na hora, o Grêmio é campeão."
+  },
+  {
+   "n": 31,
+   "date": "2012-02-15 18:49",
+   "year": 2012,
+   "text": "Lembro do tempo do PES09, Inter de Milão era o melhor time. Ninguém derruba o Ibra e saia driblando meio time e fazia gols antológicos hahah"
+  },
+  {
+   "n": 32,
+   "date": "2012-02-16 00:38",
+   "year": 2012,
+   "text": "Putz, eu tenho 141 seguidores. Quantos desses se interessam realmente pelas porcarias que posto aqui?? E só falo de futebol e cerveja aqui"
+  },
+  {
+   "n": 33,
+   "date": "2012-03-08 07:30",
+   "year": 2012,
+   "text": "Dúvida: quando eu encontrar as minhas colegas de trabalho eu desejo a elas feliz dia da Mulher? Alguns podem não gostar neh..."
+  },
+  {
+   "n": 34,
+   "date": "2012-03-27 08:55",
+   "year": 2012,
+   "text": "É no mínimo engraçado ver um clube reclamar pela truculência do futebol, se tempos atrás eles mesmos tinham a ideia do futebol pegado."
+  },
+  {
+   "n": 35,
+   "date": "2012-04-10 22:11",
+   "year": 2012,
+   "text": "A cadeira de contabilidade gerencial não está somando em nada. 4 créditos disperdiçados em uma merda dessas... Ó vida..."
+  },
+  {
+   "n": 36,
+   "date": "2012-04-22 18:04",
+   "year": 2012,
+   "text": "O Milton Neves se dizia colorado até um ano atrás. Não sei o que aconteceu de uns tempos pra cá que ele só corneteia o Inter."
+  },
+  {
+   "n": 37,
+   "date": "2012-06-24 16:22",
+   "year": 2012,
+   "text": "Juventude na série D. E pensar que esse time já fez frente ao Inter..."
+  },
+  {
+   "n": 38,
+   "date": "2012-07-30 13:10",
+   "year": 2012,
+   "text": "#Tuite10Vicios Dragon Ball, Futebol, Inter, NFL, FM12, Twitter, café, cerveja, torta de limão, AC/DC"
+  },
+  {
+   "n": 39,
+   "date": "2012-08-05 21:12",
+   "year": 2012,
+   "text": "#NFLnoEsporteInterativo acompanhando a primeira transmissão da temporada. Alegria em rever a bola oval voando \\o/"
+  },
+  {
+   "n": 40,
+   "date": "2012-09-06 01:23",
+   "year": 2012,
+   "text": "O que o Sérgio Malandro faz da vida? Não sei como dão audiência pra esse cara. Bora ver o VT de algum jogo. Menos o do Inter."
+  },
+  {
+   "n": 41,
+   "date": "2012-09-18 12:35",
+   "year": 2012,
+   "text": "Ou esse temporal é marketing do Grêmio tentando contratar o Ganso ou é o Inter tentando repatriar o Pato."
+  },
+  {
+   "n": 42,
+   "date": "2012-12-17 00:13",
+   "year": 2012,
+   "text": "6 anos atrás o mundo era pintado de vermelho. A maior alegria que tive na vida. Graças ao futebol, graças ao Inter."
+  },
+  {
+   "n": 43,
+   "date": "2012-12-19 21:17",
+   "year": 2012,
+   "text": "Jogador brasileiro reclama da maratona de jogos durante o ano. Nas férias o que ele faz? Joga futebol. Não entendo mais de futebol."
+  },
+  {
+   "n": 44,
+   "date": "2013-01-13 16:50",
+   "year": 2013,
+   "text": "O Grêmio joga dia 23 contra a LDU e dia 24 contra o Canoas. ABSURDO! Malditos estaduais."
+  },
+  {
+   "n": 45,
+   "date": "2013-01-23 22:51",
+   "year": 2013,
+   "text": "Perae, o Willian José tava jogando? Não ouvi o nome dele nesse primeiro tempo."
+  },
+  {
+   "n": 46,
+   "date": "2013-02-12 12:50",
+   "year": 2013,
+   "text": "Criaram a Avenida Andre Santos ao lado da Arena para ajudar no deslocamento Poa-Interior na volta do trabalho."
+  },
+  {
+   "n": 47,
+   "date": "2013-03-20 22:22",
+   "year": 2013,
+   "text": "http://www.iguatemiportoalegre.com.br/blog/?p=20402 Exposição Dia de Barbie Iguatemi. A empresa onde trabalho que fez a exposição :)"
+  },
+  {
+   "n": 48,
+   "date": "2013-03-28 21:28",
+   "year": 2013,
+   "text": "Não entendo algumas contratações: o Inter se livrou do Marcos Aurélio, mas trouxe Gilberto e Vitor Junior. O Grêmio trouxe o Willian Jose"
+  },
+  {
+   "n": 49,
+   "date": "2013-03-31 00:06",
+   "year": 2013,
+   "text": "Noite ouvindo todas as músicas do Avenged. Fazia tempo que não fazia isso. Deeeeeear goooood"
+  },
+  {
+   "n": 50,
+   "date": "2013-04-28 17:00",
+   "year": 2013,
+   "text": "O Esporte Interativo fez uma matéria com os melhores empresário do futebol: empresário do Keirrison e do Doni. O do Andre Santos tava lá"
+  },
+  {
+   "n": 51,
+   "date": "2013-05-15 23:25",
+   "year": 2013,
+   "text": "Vi um monte de colorado da minha TL comentando mais o jogo do Corinthians do que o do Inter. Estamos de olho."
+  },
+  {
+   "n": 52,
+   "date": "2013-09-03 20:38",
+   "year": 2013,
+   "text": "\"Tem de continuar assim. Ter cuidado com o Pará, o jogador mais perigoso deles\"  diz Walter na saída para o intervalo de Goias 1x0 Gremio"
+  },
+  {
+   "n": 53,
+   "date": "2013-12-08 17:57",
+   "year": 2013,
+   "text": "Primeiro tempo horrível do Inter. Time de série B!!"
+  },
+  {
+   "n": 54,
+   "date": "2014-03-19 23:44",
+   "year": 2014,
+   "text": "Da mesma forma que me deu nojo quando o Cristian fez gol no Inter no GreNal"
+  },
+  {
+   "n": 55,
+   "date": "2014-06-15 17:20",
+   "year": 2014,
+   "text": "Encheram o saco pra colocar tecnologia no futebol. Dae colocam e ficam duvidando ainda. Vão carpir um lote"
+  },
+  {
+   "n": 56,
+   "date": "2014-06-28 13:29",
+   "year": 2014,
+   "text": "Nunca pensei que diria isso, mas coloca o Jô, pelamordedeus"
+  },
+  {
+   "n": 57,
+   "date": "2014-07-17 20:01",
+   "year": 2014,
+   "text": "O Inter não parou durante a Copa? Condicionamento físico colorado é RIDÍCULO!! Corinthians passa como quer pela marcação"
+  },
+  {
+   "n": 58,
+   "date": "2015-05-10 22:27",
+   "year": 2015,
+   "text": "O livro podia facilmente ser +12. Já a série..."
+  },
+  {
+   "n": 59,
+   "date": "2015-10-20 00:12",
+   "year": 2015,
+   "text": "Serião... to mais entusiasmado com o novo filme do Tarantino do que o novo Star Wars."
+  },
+  {
+   "n": 60,
+   "date": "2016-02-29 00:30",
+   "year": 2016,
+   "text": "Stallone devia ter ganho Oscar com o filme Cobra!!"
+  },
+  {
+   "n": 61,
+   "date": "2016-02-29 01:27",
+   "year": 2016,
+   "text": "Glória, você gosta da música do San Smith? MÉDIO"
+  },
+  {
+   "n": 62,
+   "date": "2016-04-24 21:59",
+   "year": 2016,
+   "text": "Caralho, que ansiedade. Iniciei a leitura dos livros e 3 anos atrás e agora a história continua #GameofThrones"
+  },
+  {
+   "n": 63,
+   "date": "2016-09-08 22:05",
+   "year": 2016,
+   "text": "O jogo não seria mais interessante se fosse transmitido pela câmera de tráss do campo? Não pela lateral @everaldomarques #TUDOPELANFL"
+  },
+  {
+   "n": 64,
+   "date": "2016-09-08 23:02",
+   "year": 2016,
+   "text": "A transmissão não seria mais interessante se a camera fosse posicionada no fundo do campo? Não nas laterais? Tipo o Madden NFL @CurtiAntony"
+  },
+  {
+   "n": 65,
+   "date": "2017-02-22 21:05",
+   "year": 2017,
+   "text": "Sou colorado até o último suspiro da minha vida, mas, não posso deixar de admitir que tem sido um sofrimento cada partida do Inter"
+  },
+  {
+   "n": 66,
+   "date": "2017-03-15 23:37",
+   "year": 2017,
+   "text": "Dormir feliz hoje @dale10oficial @SCInternacional https://x.com/EloiSaldanha/status/842199695690747904"
+  },
+  {
+   "n": 67,
+   "date": "2017-03-25 19:25",
+   "year": 2017,
+   "text": "Nem 20min de jogo e tá dois a zero pro Grêmio contra sua filial de Caxias. Curioso que contra o Inter sempre jogam final de copa do mundo"
+  },
+  {
+   "n": 68,
+   "date": "2017-04-20 00:27",
+   "year": 2017,
+   "text": "Reencontrar a alegria no futebol do Inter. Que sensação boa"
+  },
+  {
+   "n": 69,
+   "date": "2017-06-06 21:09",
+   "year": 2017,
+   "text": "Segunda temporada de 13 Reasons Why será minha história com o Inter nas temporadas 2016 e 2017 @InterDD"
+  },
+  {
+   "n": 70,
+   "date": "2017-06-20 22:18",
+   "year": 2017,
+   "text": "Eu poderia dormir, mas não, to aqui vendo essa pornografia de primeiro tempo de inter vs parana"
+  },
+  {
+   "n": 71,
+   "date": "2017-07-25 21:41",
+   "year": 2017,
+   "text": "Mania horrivel do Inter de recuar sempre para o goleiro. Vem desde o tempo do Clemer"
+  },
+  {
+   "n": 72,
+   "date": "2017-08-10 22:56",
+   "year": 2017,
+   "text": "QUEREMOS SÉRIE DE SANDMAN -  Dá pra fazer um bom filme de Sandman? https://youtu.be/9jrSVfvWZ0U via @YouTube"
+  },
+  {
+   "n": 73,
+   "date": "2017-08-21 21:35",
+   "year": 2017,
+   "text": "GAME OF THRONES - Temporada 7 Episódio 6 (Análise do episódio AO VIVO) https://youtu.be/NPBI8_ZRqkk via @YouTube"
+  },
+  {
+   "n": 74,
+   "date": "2018-03-25 20:07",
+   "year": 2018,
+   "text": "Creed. Que filme! Michael B Jordan é um baita ator. Stallone no papel de Balboa é muito carisma. Quero que a franquia Rocky dure pra sempre."
+  },
+  {
+   "n": 75,
+   "date": "2018-05-03 21:02",
+   "year": 2018,
+   "text": "Temos 21 pré candidatos a presidência em 2018. Seria maldade minha pensar que alguns ali ganharam dinheiro só parar tirar votos dos outros?"
+  },
+  {
+   "n": 76,
+   "date": "2018-05-07 22:24",
+   "year": 2018,
+   "text": "Se o Daniel Craig não é o melhor Bond, Skyfall o melhor filme da franquia e música dos créditos com Adelle não for a melhor, então quero partir desse mundo"
+  },
+  {
+   "n": 77,
+   "date": "2018-05-16 22:42",
+   "year": 2018,
+   "text": "Sonho um dia ser esse SACI. Hey @SCInternacional realiza esse sonho pra mim? Faria de graça com muito prazer :) https://x.com/InternacionalCP/status/996920099033542661"
+  },
+  {
+   "n": 78,
+   "date": "2018-05-29 12:46",
+   "year": 2018,
+   "text": "Nesses momentos de debate econômico e político, recomendo fortemente a leitura do livro \"50 ideias da Economia que você precisa conhecer\". O título é autoexplicativo"
+  },
+  {
+   "n": 79,
+   "date": "2018-09-05 21:17",
+   "year": 2018,
+   "text": "Lisca merecia uma chance no Inter, com time estruturado, tempo de trabalho"
+  },
+  {
+   "n": 80,
+   "date": "2018-09-23 11:57",
+   "year": 2018,
+   "text": "Lisca doido dando trabalho ao Grêmio. Eu queria de verdade que esse cara voltasse ao Inter em algum momento"
+  },
+  {
+   "n": 81,
+   "date": "2018-10-25 11:06",
+   "year": 2018,
+   "text": "Dia 30 sem café. Então...servi dois dedos de café. Tô só degustando o cheiro. Que cheiro dos deuses. Devia ter um Ajax cheiro café pra passar pano na casa e deixar cheirando tudo de café. https://t.co/n8TfaA0klA"
+  },
+  {
+   "n": 82,
+   "date": "2018-11-03 14:02",
+   "year": 2018,
+   "text": "Eu havia esquecido Game of Thrones. Agora que começaram a sair imagens e notícias da última temporada, começou a bater a ansiedade e não há nada que tire essa sensação ruim"
+  },
+  {
+   "n": 83,
+   "date": "2019-01-06 11:02",
+   "year": 2019,
+   "text": "Os lendários saiyajins te esperam no cinema para as maiores batalhas da história. #DragonBallSuperBrolyOFilme, hoje nos cinemas."
+  },
+  {
+   "n": 84,
+   "date": "2019-01-11 10:01",
+   "year": 2019,
+   "text": "A Sombra do Vento. Desconheço livro melhor para se ler tomando café num dia chuvoso. Recomendações?"
+  },
+  {
+   "n": 85,
+   "date": "2019-01-20 18:49",
+   "year": 2019,
+   "text": "Seria interessante o Saints matar esse jogo logo. Tem a estreia do Colorado no gaúcho em seguida"
+  },
+  {
+   "n": 86,
+   "date": "2019-01-29 19:52",
+   "year": 2019,
+   "text": "Ao tentar tocar as músicas que gosto, dos meus ídolos, fico pensando que me conecto à eles de alguma forma. Nirvana, The Cure e Audioslave são minhas principais influências aqui"
+  },
+  {
+   "n": 87,
+   "date": "2019-01-30 19:11",
+   "year": 2019,
+   "text": "Eu queria ler um estudo sobre a paixão por um clube de futebol. O quanto de raiva, tensão, alegria, euforia que eu passo assistindo o Inter jogar não é normal"
+  },
+  {
+   "n": 88,
+   "date": "2019-03-19 12:58",
+   "year": 2019,
+   "text": "Love, Death + Robots é muito interessante. Série antologia que mistura tecnologia, cultura cyberpunk e robôs. São episódios curtos e que dá pra maratonar em um dia."
+  },
+  {
+   "n": 89,
+   "date": "2019-07-13 00:07",
+   "year": 2019,
+   "text": "13 de Julho, dia Internacional do Rock. E de mostrar que #RockIsAlive"
+  },
+  {
+   "n": 90,
+   "date": "2019-09-09 10:12",
+   "year": 2019,
+   "text": "Meu podcast favorito de 2019. Valeu @crisdias - Adoro meu trabalho! — com Veronica Oliveira Episódio de Boa Noite Internet"
+  },
+  {
+   "n": 91,
+   "date": "2019-09-18 21:08",
+   "year": 2019,
+   "text": "Deus... Sou eu novamente... Abençoa o @SCInternacional amém https://t.co/uyUAXsGCxt"
+  },
+  {
+   "n": 92,
+   "date": "2019-11-11 08:01",
+   "year": 2019,
+   "text": "O @crisdias fez com que eu aguardasse pela segunda de manhã com certa ansiedade. É quando ouço o Boa Noite Internet no caminho pro trabalho. Valeu Cris 😘"
+  },
+  {
+   "n": 93,
+   "date": "2019-12-17 11:53",
+   "year": 2019,
+   "text": "As redes sociais do @SCInternacional estão dando um show nessa semana. Além disso, os colorados desse site são as melhores pessoas. O inter pode tá mal, mas sempre me divirto por aqui"
+  },
+  {
+   "n": 94,
+   "date": "2020-01-29 16:29",
+   "year": 2020,
+   "text": "Não administro nem a minha vida direito, quem diria uma empresa https://x.com/nadiardgs/status/1222546475781165058"
+  },
+  {
+   "n": 95,
+   "date": "2020-02-11 20:39",
+   "year": 2020,
+   "text": "Gosto da intensidade que esses reforços colorados possuem. Marcos Guilherme, Moisés, Galhardo, Boschilia... Olha... Tô iludido"
+  },
+  {
+   "n": 96,
+   "date": "2020-02-26 11:03",
+   "year": 2020,
+   "text": "Comecei a odisseia de ler It do Stephen King e não posso deixar de pensar que ele é deveras prolixo nesse livro. Detalhes em demasia deixam o livro tedioso em certos trechos"
+  },
+  {
+   "n": 97,
+   "date": "2020-03-24 23:29",
+   "year": 2020,
+   "text": "Bah seria interessante se tu pudesse fazer algo a respeito né... Sei lá... https://x.com/RodrigoMaia/status/1242627204892278784"
+  },
+  {
+   "n": 98,
+   "date": "2020-08-14 18:03",
+   "year": 2020,
+   "text": "Messi tá infeliz no Barcelona. Podia vir esquentar o banco do Potker no @SCInternacional"
+  },
+  {
+   "n": 99,
+   "date": "2020-08-22 20:43",
+   "year": 2020,
+   "text": "Casei 10 conto na vitória e que não sofre mais gol @SCInternacional"
+  },
+  {
+   "n": 100,
+   "date": "2020-10-04 00:00",
+   "year": 2020,
+   "text": "Se o @SCInternacional pega o @CuiabaEC, leva uns 5 no lombo... Certeza https://x.com/goleada_info/status/1312587658410037248"
+  },
+  {
+   "n": 101,
+   "date": "2020-10-11 13:22",
+   "year": 2020,
+   "text": "Há muito tempo que eu não corria acima de 10k. E hoje rolou. Prazer de sentir a vida pulsando dentro de mim. Endorfina pura. https://t.co/oZg0RoMR20"
+  },
+  {
+   "n": 102,
+   "date": "2020-11-10 13:30",
+   "year": 2020,
+   "text": "Pelo que ouço no sala de redação o inter devia ter contratado o Abel desde o início da temporada. É a solução da lavoura."
+  },
+  {
+   "n": 103,
+   "date": "2021-02-04 21:48",
+   "year": 2021,
+   "text": "Mas me prometeram que iam ajudar o @SCInternacional"
+  },
+  {
+   "n": 104,
+   "date": "2021-02-05 18:50",
+   "year": 2021,
+   "text": "Ajudem esse projeto e esse Colorado foda. Vamos seguir relembrando a linda história do nosso @SCInternacional https://x.com/memoriacolorada/status/1349412693556551683"
+  },
+  {
+   "n": 105,
+   "date": "2021-04-09 19:07",
+   "year": 2021,
+   "text": "quem me interpretaria num filme biográfico? https://x.com/LucHenriques/status/1380639518399807488"
+  },
+  {
+   "n": 106,
+   "date": "2021-06-03 19:52",
+   "year": 2021,
+   "text": "Magina a pelada que não seria @SCInternacional VS @Cruzeiro https://t.co/PxkZV6eUp4"
+  },
+  {
+   "n": 107,
+   "date": "2021-06-16 22:07",
+   "year": 2021,
+   "text": "Enquanto eu rumino a derrota da merda do Inter, faço minha mantinha de tricô, assistindo com agonia a terceira temporada de Handmaid's Tale e degustando o Chopp local"
+  },
+  {
+   "n": 108,
+   "date": "2021-07-17 23:01",
+   "year": 2021,
+   "text": "Com a vitória do grêmio, a. Vitória do inter é obrigação"
+  },
+  {
+   "n": 109,
+   "date": "2021-07-23 17:28",
+   "year": 2021,
+   "text": "Talvez por estar mal acostumado a ler livros como Harry Potter, crônicas saxonicas, crônicas de gelo e fogo... Tenho me entendiado rápido com minhas leituras recentes:"
+  },
+  {
+   "n": 110,
+   "date": "2021-07-23 19:04",
+   "year": 2021,
+   "text": "Acabei de me dar conta de que dois anos atrás deixei uma vida inteira pra trás. Tinha tudo o que dinheiro compra e financia."
+  },
+  {
+   "n": 111,
+   "date": "2021-07-25 18:28",
+   "year": 2021,
+   "text": "Espero nada menos que a melhor atuação da história do Internacional dos senhores dourado e galhardo, após o episódio do aeroporto"
+  },
+  {
+   "n": 112,
+   "date": "2021-09-16 18:01",
+   "year": 2021,
+   "text": "Trecho do livro do @outrofobia onde ele fala sobre meditar me remete a um trecho do filme Soul:"
+  },
+  {
+   "n": 113,
+   "date": "2021-10-01 20:19",
+   "year": 2021,
+   "text": "Essa história de quase todos clubes da série classificarem para competição internacional me lembra o Brasfoot, onde tinha 10 clubes na série A quase todos iam pra LA ou pra Sula"
+  },
+  {
+   "n": 114,
+   "date": "2022-01-10 21:50",
+   "year": 2022,
+   "text": "A próxima artilheira do @ColoradasGurias @SCInternacional https://t.co/ogqZgO1nsg"
+  },
+  {
+   "n": 115,
+   "date": "2022-05-01 18:14",
+   "year": 2022,
+   "text": "A ansiedade bate sempre do nada. E ela vem sempre com insegurança, medo, angústia, lágrimas. Como passar por isso? https://t.co/NkRsLDSelB"
+  },
+  {
+   "n": 116,
+   "date": "2022-05-21 09:23",
+   "year": 2022,
+   "text": "Se nas primeiras duas semanas a galera perde o interesse no filme, acreditasse que a procura pelos outros filmes cresceria. Pq as exibições destes continuam sendo para as moscas? https://x.com/marinarodri__/status/1527636347497992196"
+  },
+  {
+   "n": 117,
+   "date": "2022-06-04 11:41",
+   "year": 2022,
+   "text": "Meu Deus alguém faça um desses pro @SCInternacional https://x.com/brunoacanfora/status/1532871089738555392"
+  },
+  {
+   "n": 118,
+   "date": "2022-08-03 22:56",
+   "year": 2022,
+   "text": "HD externo com 1 terá de filmes e série. Daria ficar umas semanas de boas."
+  },
+  {
+   "n": 119,
+   "date": "2022-08-30 14:37",
+   "year": 2022,
+   "text": "Comer beterraba e ficar com medo de estar com alguma hemorragia interna"
+  },
+  {
+   "n": 120,
+   "date": "2022-09-03 16:56",
+   "year": 2022,
+   "text": "Gente a Eloisa ficou com a avó e tenho 24 hrs de tempo só pra mim. Indiquem filmes top que eu não me arrependeria"
+  },
+  {
+   "n": 121,
+   "date": "2022-12-09 21:38",
+   "year": 2022,
+   "text": "Melhor parte do ano pro torcedor Colorado é quando o elenco tá de férias. Foda é quando irmão de jogador vem dar letra no Twitter https://x.com/danilotreta/status/1601279402632847361"
+  },
+  {
+   "n": 122,
+   "date": "2023-01-15 21:38",
+   "year": 2023,
+   "text": "Um ansioso de férias, sem compromisso, sem dinheiro que passa o dia em casa é pedir pra dar gatilho."
+  },
+  {
+   "n": 123,
+   "date": "2023-03-11 10:27",
+   "year": 2023,
+   "text": "Imaginando aqui um roteiro de um filme scifi para levar pro cinemas a história da música Eva da Ivete Sangalo"
+  },
+  {
+   "n": 124,
+   "date": "2023-04-13 20:05",
+   "year": 2023,
+   "text": "Queria uma filme/série com oscar isaac e Pedro Pascal"
+  },
+  {
+   "n": 125,
+   "date": "2023-04-15 22:39",
+   "year": 2023,
+   "text": "Aleas... Tem uma filme que tentou adaptar o jogo com o Mark Wahlberg que eu acho deveras interessante... Ainda que fuja um pouco da história original do xogo https://x.com/PassagemSecreta/status/1647289068395409408"
+  },
+  {
+   "n": 126,
+   "date": "2023-04-17 08:20",
+   "year": 2023,
+   "text": "Presencial: acordar correndo sem tempo pra café e nada 7 além de se arrumar. 1hrs em trânsito."
+  },
+  {
+   "n": 127,
+   "date": "2023-07-28 23:44",
+   "year": 2023,
+   "text": "Guardiões volume 3 me pegou pela forma que o Rocket se sente deslocado . De como ele era e de como evoluiu até o terceiro filme. Ele tinha amigos e não sabia... Tinha uma família e não sabia"
+  },
+  {
+   "n": 128,
+   "date": "2023-10-19 12:10",
+   "year": 2023,
+   "text": "O Bruno interrompendo o Marrone foi o auge dessa live e da minha experiência com a pandemia... Bons tempos. "
+  },
+  {
+   "n": 129,
+   "date": "2023-10-26 22:53",
+   "year": 2023,
+   "text": "Deus está morto e nos deixou a moda caralha aqui, cheios de angústia e dúvidas. Ao menos nos deixou destilados, vinhos, malte e café"
+  },
+  {
+   "n": 130,
+   "date": "2024-01-05 12:32",
+   "year": 2024,
+   "text": "Em tempos de rede social, tem que dar prova de vida é um inferno."
+  },
+  {
+   "n": 131,
+   "date": "2024-01-12 20:57",
+   "year": 2024,
+   "text": "Pra que terapia se eu posto tudo aqui? Se vcs interagissem eu economizaria uma nota em terapia e whisky"
+  },
+  {
+   "n": 132,
+   "date": "2024-01-13 14:00",
+   "year": 2024,
+   "text": "Eu iria com minha melhor camisa do inter na estreia do Gauchão, com a Eloisa, no meu aniversário... Mas não vai rolar https://t.co/0RUekggxLe"
+  },
+  {
+   "n": 133,
+   "date": "2024-02-13 20:25",
+   "year": 2024,
+   "text": "Não adianta... Dragon Ball segue sendo minha série conforto pros momentos de introspecção"
+  },
+  {
+   "n": 134,
+   "date": "2024-02-24 11:37",
+   "year": 2024,
+   "text": "Leia \"Aprender a Viver - Filosofia para os Novos Tempos\""
+  },
+  {
+   "n": 135,
+   "date": "2024-03-09 17:36",
+   "year": 2024,
+   "text": "Eu sempre disse que sou fã dos livros. Assim como as Crônicas de Gelo e Fogo, a adaptação pro filme e pra série são ~medianas~ comparado ao material original https://x.com/cacocardassi/status/1766111197521129771"
+  },
+  {
+   "n": 136,
+   "date": "2024-07-16 18:57",
+   "year": 2024,
+   "text": "Eu podia ver o jogo em casa e me estressar do quentinho da minha cama mas decidi ir pra rua com esse frio. É o inter"
+  },
+  {
+   "n": 137,
+   "date": "2024-12-28 19:23",
+   "year": 2024,
+   "text": "Queria dar essa vida de interior pra Elo. Coisa mais gostosa estar na natureza https://t.co/c5bbfMkq5u"
+  },
+  {
+   "n": 138,
+   "date": "2025-03-27 15:24",
+   "year": 2025,
+   "text": "Eu só posso ter acesso a um dinheiro que é meu, de trabalho e suor meu, se eu pagar um juro fudido pra banco?"
+  },
+  {
+   "n": 139,
+   "date": "2025-05-02 18:44",
+   "year": 2025,
+   "text": "Visão da criadora de Harry Potter não influencia na série que adapta a obra da criadora de Harry Potter"
+  },
+  {
+   "n": 140,
+   "date": "2025-07-30 22:16",
+   "year": 2025,
+   "text": "Se juntar eu e as gurias do meu setor fazemos um Deus me acuda contra esse time do inter."
+  },
+  {
+   "n": 141,
+   "date": "2025-11-29 17:26",
+   "year": 2025,
+   "text": "Eu abro o Twitter e todo dia o Internacional arranja uma forma diferente de estragar meu dia"
+  },
+  {
+   "n": 142,
+   "date": "2025-11-30 13:00",
+   "year": 2025,
+   "text": "Falta uma ferramenta de IA no Kindle pra traduzir em tempo real livros que não tem tradução ptbr"
+  },
+  {
+   "n": 143,
+   "date": "2025-12-13 15:07",
+   "year": 2025,
+   "text": "A confraria chamada Sport Club Internacional https://x.com/leonardomoll_/status/1999880561918132423"
+  },
+  {
+   "n": 144,
+   "date": "2026-01-02 16:35",
+   "year": 2026,
+   "text": "De férias na praia não existe ansiedade e burnout https://t.co/lqJF1YKxw1"
+  },
+  {
+   "n": 145,
+   "date": "2026-01-06 22:27",
+   "year": 2026,
+   "text": "Esse vingadores tá recheado de personagem. Quanto tempo de filme? 3 horas?"
+  },
+  {
+   "n": 146,
+   "date": "2026-02-12 13:05",
+   "year": 2026,
+   "text": "Tempo que eu não perdia um jogo da Premiere League. Acordava de manhã cedo aos sábados e via todos. Intercalava com alemão, espanhol e italiano. https://x.com/RedArmyBrasil/status/2021938158376825044"
+  },
+  {
+   "n": 147,
+   "date": "2026-03-31 15:35",
+   "year": 2026,
+   "text": "Ansiedade batendo na porta e o que a gente faz? Toma café com ela."
+  },
+  {
+   "n": 148,
+   "date": "2026-04-10 08:03",
+   "year": 2026,
+   "text": "Não só ao cinema, mas aos livros, séries, futebol. Recentemente comecei a desenhar também. Enfim... Tá difícil https://x.com/CinemaTweets1/status/2042557648546250928"
+  },
+  {
+   "n": 149,
+   "date": "2026-05-24 21:15",
+   "year": 2026,
+   "text": "A forma que você gasta seu tempo de vida fala mais sobre você do que a forma que você gasta seu dinheiro."
+  },
+  {
+   "n": 150,
+   "date": "2026-07-01 23:52",
+   "year": 2026,
+   "text": "Meu Deus eu sinto sdds de me estressar com o Internacional"
+  }
+ ]
+}

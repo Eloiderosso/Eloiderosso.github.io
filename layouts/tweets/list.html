@@ -1,0 +1,58 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="section-intro">{{ .Content }}</div>
+
+{{ $stats := hugo.Data.tweets_stats }}
+<section class="stats">
+  <div><strong>{{ $stats.total }}</strong><span>posts no arquivo</span></div>
+  <div><strong>{{ $stats.por_tipo.original }}</strong><span>próprios</span></div>
+  <div><strong>{{ $stats.por_tipo.retweet }}</strong><span>retweets</span></div>
+  <div><strong>{{ $stats.por_tipo.resposta }}</strong><span>respostas</span></div>
+  <div><strong>2009–2026</strong><span>18 anos</span></div>
+</section>
+
+<h2>150 tweets próprios curados</h2>
+<p class="note">Somente tweets próprios, sem retweets e sem respostas. Excluídos tweets só com link ou com menos de 15 caracteres. Texto exato, sem reescrever. Sem métricas de engajamento: o arquivo não as tem.</p>
+<div class="curated">
+  {{ $cur := hugo.Data.tweets_curados }}
+  {{ $scratch := newScratch }}
+  {{ range $cur.tweets }}
+    {{ if ne ($scratch.Get "year") .year }}
+      {{ $scratch.Set "year" .year }}<h3>{{ .year }}</h3>
+    {{ end }}
+    <article class="tweet">
+      <p>{{ .text }}</p>
+      <p class="meta">{{ .date }}</p>
+    </article>
+  {{ end }}
+</div>
+
+<h2>Arquivo completo — 52.733 posts</h2>
+<p class="note">Escolha um ano para carregar. O arquivo é carregado sob demanda, ano a ano; a busca e o filtro valem para o ano carregado. Nada aqui é inventado.</p>
+<div class="archive-controls">
+  <div class="year-buttons" id="yearButtons"></div>
+  <div class="filters">
+    <label>Tipo
+      <select id="typeFilter">
+        <option value="todos">Todos</option>
+        <option value="original">Próprios</option>
+        <option value="retweet">Retweets</option>
+        <option value="resposta">Respostas</option>
+      </select>
+    </label>
+    <label>Buscar no ano
+      <input type="search" id="searchInput" placeholder="palavra ou frase…" autocomplete="off">
+    </label>
+  </div>
+</div>
+<p class="meta" id="archiveStatus">Escolha um ano acima para começar.</p>
+<div id="archiveResults"></div>
+<p class="center"><button id="loadMore" type="button" hidden>Carregar mais</button></p>
+
+{{ $js := resources.Get "js/tweets.js" | resources.ExecuteAsTemplate "js/tweets.js" . | minify | fingerprint }}
+<script>
+window.TWEET_YEARS = {{ $stats.por_ano | jsonify }};
+window.TWEET_BASE = "{{ .Site.BaseURL }}";
+</script>
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}

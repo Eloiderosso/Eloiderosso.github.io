@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article class="post">
+  <h1>{{ .Title }}</h1>
+  <p class="meta">{{ .Params.data_exibida }}{{ if .Params.editado }} · editado{{ end }}{{ if .Params.video }} · vídeo{{ end }}</p>
+  <div class="post-body">{{ .Content }}</div>
+  <p class="back"><a href="{{ "textos/" | relURL }}">← Todos os textos</a></p>
+</article>
+{{ end }}

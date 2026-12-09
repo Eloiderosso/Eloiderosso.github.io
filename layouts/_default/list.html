@@ -1,0 +1,14 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="section-intro">{{ .Content }}</div>
+<ul class="post-list">
+  {{ $p := .Paginate (.Pages.ByWeight) }}
+  {{ range $p.Pages }}
+  <li>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <span class="meta">{{ .Params.data_exibida }}{{ if .Params.cortado }} · texto cortado pelo feed{{ end }}</span>
+  </li>
+  {{ end }}
+</ul>
+{{ template "_internal/pagination.html" . }}
+{{ end }}

@@ -1,0 +1,22 @@
+# Blog do Elói — Hugo
+# baseURL "/" é um placeholder para builds locais. Na publicação, o
+# workflow do GitHub Actions passa --baseURL com o usuário do repositório
+# (https://<usuario>.github.io/). Troque aqui se for publicar em outro lugar.
+baseURL = "/"
+locale = "pt-BR"
+title = "Blog do Elói"
+paginate = 12
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[pagination]
+  pagerSize = 12
+
+[markup.goldmark.renderer]
+  # O conteúdo (Instagram/Giro) usa HTML próprio para galerias; é conteúdo
+  # nosso, gerado a partir das fontes compiladas.
+  unsafe = true
+
+[params]
+  description = "Textos, tweets, Instagram e o Giro do Elói — tudo num lugar que é meu."
+  author = "Elói de Rosso"
