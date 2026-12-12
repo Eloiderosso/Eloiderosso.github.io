@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel do Elói</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family: sans-serif; }
+  body { background:#101418; color:#f2f4f6; height:100vh; overflow:hidden; }
+  #foto { position:fixed; inset:0; background-size:cover; background-position:center; opacity:.45; transition:opacity 1.5s; }
+  #veu { position:fixed; inset:0; background:linear-gradient(180deg, rgba(10,14,18,.25), rgba(10,14,18,.88)); }
+  #conteudo { position:relative; height:100vh; display:flex; flex-direction:column; justify-content:space-between; padding:6vh 7vw; }
+  #topo { display:flex; justify-content:space-between; align-items:flex-start; }
+  #cidade { font-size:4.5vw; letter-spacing:.15em; text-transform:uppercase; color:#ffb3b3; }
+  #clima { text-align:right; }
+  #temp { font-size:13vw; font-weight:200; line-height:1; }
+  #cond { font-size:4.5vw; color:#cfd8de; }
+  #minmax { font-size:4vw; color:#9fb0ba; margin-top:.5vh; }
+  #meio { text-align:center; }
+  #hora { font-size:26vw; font-weight:200; line-height:1; }
+  #data { font-size:5.5vw; color:#e8eef2; text-transform:capitalize; margin-top:1vh; }
+  #atalhos { display:flex; gap:3vw; justify-content:center; flex-wrap:wrap; }
+  #atalhos a { color:#fff; text-decoration:none; font-size:4.2vw; padding:1.6vh 4vw; border:1px solid rgba(255,255,255,.45); border-radius:999px; background:rgba(180,20,30,.35); }
+  #rodape { text-align:center; font-size:3.6vw; color:#8fa1ad; margin-top:3vh; }
+</style>
+</head>
+<body>
+<div id="foto"></div><div id="veu"></div>
+<div id="conteudo">
+  <div id="topo">
+    <div id="cidade">Porto Alegre</div>
+    <div id="clima"><div id="temp">--°</div><div id="cond">buscando o clima…</div><div id="minmax"></div></div>
+  </div>
+  <div id="meio"><div id="hora">--:--</div><div id="data"></div></div>
+  <div>
+    <div id="atalhos">
+      <a href="https://x.com">X</a>
+      <a href="https://www.youtube.com">YouTube</a>
+      <a href="https://open.spotify.com">Spotify</a>
+      <a href="https://www.google.com/search?q=internacional+proximo+jogo">Inter</a>
+    </div>
+    <div id="rodape">Painel do Elói</div>
+  </div>
+</div>
+<script>
+function relogio(){var d=new Date();var h=('0'+d.getHours()).slice(-2),m=('0'+d.getMinutes()).slice(-2);
+document.getElementById('hora').textContent=h+':'+m;
+var dias=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+var meses=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+document.getElementById('data').textContent=dias[d.getDay()]+', '+d.getDate()+' de '+meses[d.getMonth()];}
+relogio();setInterval(relogio,10000);
+var condicoes={0:'céu limpo',1:'quase limpo',2:'parcialmente nublado',3:'nublado',45:'neblina',48:'neblina',51:'garoa fraca',53:'garoa',55:'garoa forte',61:'chuva fraca',63:'chuva',65:'chuva forte',80:'pancadas de chuva',81:'pancadas de chuva',82:'pancadas fortes',95:'trovoada',96:'trovoada com granizo',99:'trovoada com granizo'};
+function clima(){var url='https://api.open-meteo.com/v1/forecast?latitude=-30.0346&longitude=-51.2177&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=America%2FSao_Paulo&forecast_days=1';
+fetch(url).then(function(r){return r.json();}).then(function(j){
+document.getElementById('temp').textContent=Math.round(j.current.temperature_2m)+'°';
+document.getElementById('cond').textContent=condicoes[j.current.weather_code]||'Porto Alegre';
+document.getElementById('minmax').textContent='mín '+Math.round(j.daily.temperature_2m_min[0])+'° · máx '+Math.round(j.daily.temperature_2m_max[0])+'°';
+}).catch(function(){document.getElementById('cond').textContent='sem conexão pro clima';});}
+clima();setInterval(clima,30*60*1000);
+var atual=0;
+function trocaFoto(){var el=document.getElementById('foto');var img=new Image();
+img.onload=function(){el.style.opacity=0;setTimeout(function(){el.style.backgroundImage='url('+img.src+')';el.style.opacity=.45;},800);};
+img.src='https://picsum.photos/seed/eloi'+(atual%20)+'/1024/600';atual++;}
+trocaFoto();setInterval(trocaFoto,30000);
+</script>
+</body>
+</html>
